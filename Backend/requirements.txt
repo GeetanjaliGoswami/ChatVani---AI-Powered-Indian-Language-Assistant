@@ -1,0 +1,19 @@
+# Core Framework
+Flask==2.3.3
+flask-cors==4.0.0
+flask-socketio==5.3.4
+python-socketio==5.9.0
+eventlet==0.33.3
+
+# Speech Processing
+SpeechRecognition==3.10.0
+pyttsx3==2.90
+gTTS==2.3.2
+
+# Audio Handling - Using sounddevice instead of pyaudio
+sounddevice==0.4.6
+soundfile==0.12.1
+
+# Utilities
+numpy==1.24.3
+requests==2.31.0
